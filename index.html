@@ -830,7 +830,7 @@ async function sendResults(score, percent, forced) {
     time: state.elapsed
   };
   try {
-    await fetch('https://script.google.com/macros/s/AKfycbyVpb_lNKAsLHtl4m3sOFC-_vopmhzzptIt4hVdwsGzsVOCSDE61R80ozutkPfJTw9WCA/exec', {
+   https://script.google.com/macros/s/AKfycbyVpb_lNKAsLHtl4m3sOFC-_vopmhzzptIt4hVdwsGzsVOCSDE61R80ozutkPfJTw9WCA/exec, {
       method: 'POST',
       mode: 'no-cors',
       headers: { 'Content-Type': 'application/json' },
@@ -847,8 +847,7 @@ async function sendResults(score, percent, forced) {
 window.addEventListener('beforeunload', () => {
   if (!state.done && state.startTime) {
     finishTest(true);
-    navigator.sendBeacon(
-      'https://script.google.com/macros/s/AKfycbyVpb_lNKAsLHtl4m3sOFC-_vopmhzzptIt4hVdwsGzsVOCSDE61R80ozutkPfJTw9WCA/exec',
+    https://script.google.com/macros/s/AKfycbyVpb_lNKAsLHtl4m3sOFC-_vopmhzzptIt4hVdwsGzsVOCSDE61R80ozutkPfJTw9WCA/exec,
       JSON.stringify({
         name: state.name, class: state.cls, variant: String(state.variant),
         score: state.answers.filter((a, i) => a === state.questions[i]?.ans).length,
